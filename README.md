@@ -9,7 +9,7 @@ An open-study archive of JEE Advanced (formerly IIT-JEE) Mathematics PYQs spanni
 - **Chronological Archives:** Year-wise problem sets from 1978 through 2026.
 - **Tags & Metadata:** Question formats (MCQ, Numerical, Match-the-Column) and syllabus alignment.
 
-### Olympiad Chapterwise Archive (`AIME_PRMO_IOQM_Questions_by_Chapter.pdf`)
+### Olympiad Chapterwise Archive 
 **1,136 questions** sorted by chapter (163 pages total):
 - **AIME (2000–2026):** 810 questions (54 papers: I and II each year, 15 questions each).
 - **PRMO & IOQM (2012–2025):** 326 questions across PRMO (2012–2015 Mumbai/Set A–B, 2017–2019) and IOQM (2020–21 MO1, 2021–22 Part A, 2022 M1, 2024, and 2025 7 Sep & 28 Sep sittings).
